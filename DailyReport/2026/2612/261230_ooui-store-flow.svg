@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="504" viewBox="0 0 880 504" role="img" aria-labelledby="label desc" lang="ja">
+  <title id="label">閉店時刻の誤りに気づいた後の二つの経路</title>
+  <desc id="desc">確認と変更の入口を分けた例では、編集の前に店舗と日付を選び直す。同じ日の行から編集に進める例では、みなと店の12月31日を引き継ぐ。</desc>
+  <style>
+    text { font-family: "Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif; fill: #152f45; font-size: 20px }
+    .heading { font-size: 23px; font-weight: 700 }
+    .tag { font-size: 17px; font-weight: 700; fill: #486076 }
+    .strong { font-size: 21px; font-weight: 700 }
+    .warn { fill: #91400f }
+    .ok { fill: #006259 }
+    .line { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round }
+  </style>
+  <rect width="880" height="504" rx="16" fill="#f4f7fa"/>
+  <text x="28" y="43" class="heading">A　確認と変更の入口を分けた場合</text>
+  <rect x="28" y="64" width="240" height="117" rx="10" stroke="#bbcbd8" fill="white"/>
+  <text x="46" y="94" class="tag">確認　みなと店</text>
+  <text x="46" y="128" class="strong">12月31日　18時閉店</text>
+  <text x="46" y="161" class="warn">連絡と違う</text>
+  <path class="line" stroke="#758ba0" d="M276 122h25m-7-7 7 7-7 7"/>
+  <rect x="310" y="64" width="260" height="117" rx="10" stroke="#bd6b33" stroke-dasharray="6 4" fill="#fff2e5"/>
+  <text x="328" y="94" class="tag warn">変更メニューに戻る</text>
+  <text x="328" y="128" class="strong warn">どの店舗ですか？</text>
+  <text x="328" y="161" class="strong warn">何月何日ですか？</text>
+  <path class="line" stroke="#758ba0" d="M578 122h25m-7-7 7 7-7 7"/>
+  <rect x="612" y="64" width="240" height="117" rx="10" stroke="#bbcbd8" fill="white"/>
+  <text x="630" y="94" class="tag">編集　みなと店</text>
+  <text x="630" y="128" class="strong">12月31日　17時閉店</text>
+  <text x="630" y="161">保存する</text>
+  <text x="28" y="218" class="warn">確認と編集を別々にテストすると、間の選び直しを見落とす。</text>
+  <path d="M28 248H852" stroke="#cad6e0"/>
+  <text x="28" y="291" class="heading">B　確認した日の行から編集できる場合</text>
+  <rect x="28" y="313" width="240" height="117" rx="10" stroke="#72aaa5" fill="white"/>
+  <text x="46" y="343" class="tag">確認　みなと店</text>
+  <text x="46" y="377" class="strong">12月31日　18時閉店</text>
+  <text x="46" y="410" class="ok" font-weight="700">この日を編集</text>
+  <path class="line" stroke="#037067" d="M282 371h315m-9-9 9 9-9 9"/>
+  <text x="440" y="353" text-anchor="middle" class="strong ok">みなと店・12月31日</text>
+  <text x="440" y="406" text-anchor="middle" class="ok">店舗IDと日付を渡す</text>
+  <rect x="612" y="313" width="240" height="117" rx="10" stroke="#72aaa5" fill="white"/>
+  <text x="630" y="343" class="tag">編集　みなと店</text>
+  <text x="630" y="377" class="strong">12月31日　17時閉店</text>
+  <text x="630" y="410">保存する</text>
+  <text x="28" y="470" class="ok">掲載が初めから17時なら、確認だけで終わる。保存は不要。</text>
+</svg>
