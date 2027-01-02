@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="765" viewBox="0 0 1200 765">
+  <title id="title">一覧にない配管Bを原図から追加する</title>
+  <desc id="desc">原図のAだけを検出したときも、Bの位置を選んで手動で追加できる画面案。</desc>
+  <defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="11" refY="7" orient="auto-start-reverse">
+      <path d="M1 1 L12 7 L1 13 Z" fill="#4C6173"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="765" fill="#FFFFFF"/>
+  <text x="46" y="51" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="21" font-weight="700" fill="#066D64" text-anchor="start">01   /   OOUIの画面案</text>
+  <text x="46" y="105" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="34" font-weight="700" fill="#152F49" text-anchor="start">検出一覧に存在しない配管Bを、どこから追加するか</text>
+  <rect x="45" y="145" width="1110" height="503" rx="14" fill="white" stroke="#C9D8DE" stroke-width="2"/>
+  <rect x="45" y="145" width="1110" height="68" rx="12" fill="#152F49" stroke="none" stroke-width="2"/>
+  <rect x="45" y="192" width="1110" height="21" rx="0" fill="#152F49" stroke="none" stroke-width="2"/>
+  <text x="72" y="189" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="white" text-anchor="start">配管図　D-01　／　第2版</text>
+  <text x="1120" y="188" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="22" font-weight="400" fill="#D8E7F2" text-anchor="end">解析結果を原図に重ねて表示</text>
+  <rect x="47" y="213" width="674" height="433" rx="0" fill="#F5F9FB" stroke="none" stroke-width="2"/>
+  <path d="M49 241 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 273 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 305 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 337 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 369 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 401 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 433 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 465 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 497 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 529 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 561 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 593 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M49 625 H721" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M74 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M106 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M138 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M170 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M202 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M234 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M266 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M298 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M330 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M362 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M394 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M426 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M458 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M490 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M522 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M554 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M586 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M618 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M650 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M682 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M714 214 V646" fill="none" stroke="#E0E9EF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M88 274 H668 V597 H88 Z M334 275 V322 M334 437 V595 M505 275 V377 H667 M505 548 V595" fill="none" stroke="#A3B5C1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M136 358 H396" fill="none" stroke="#B4DFDA" stroke-width="25" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <path d="M136 358 H396" fill="none" stroke="#066D64" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <circle cx="136" cy="358" r="10" fill="#066D64"/>
+  <circle cx="396" cy="358" r="10" fill="#066D64"/>
+  <text x="148" y="332" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="#066D64" text-anchor="start">A   10 m</text>
+  <path d="M138 528 V454 H575 V541" fill="none" stroke="#152F49" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <circle cx="138" cy="528" r="9" fill="#152F49"/>
+  <circle cx="575" cy="541" r="9" fill="#152F49"/>
+  <text x="159" y="435" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="#152F49" text-anchor="start">B   22 m</text>
+  <circle cx="451" cy="454" r="17" fill="#A84A13"/>
+  <circle cx="451" cy="454" r="10" fill="white"/>
+  <circle cx="451" cy="454" r="6" fill="#A84A13"/>
+  <path d="M451 468 V499 H406" fill="none" stroke="#A84A13" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <rect x="228" y="494" width="286" height="67" rx="10" fill="#A84A13" stroke="none" stroke-width="2"/>
+  <text x="371" y="537" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="24" font-weight="700" fill="white" text-anchor="middle">＋ ここに配管を追加</text>
+  <path d="M722 213 V645" fill="none" stroke="#C9D8DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <text x="755" y="268" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="26" font-weight="700" fill="#152F49" text-anchor="start">拾い出し一覧</text>
+  <text x="1119" y="267" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="23" font-weight="500" fill="#4C6173" text-anchor="end">1 本</text>
+  <path d="M756 294 H1120" fill="none" stroke="#C9D8DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <text x="755" y="346" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="28" font-weight="700" fill="#152F49" text-anchor="start">A</text>
+  <text x="827" y="346" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="26" font-weight="600" fill="#152F49" text-anchor="start">10 m</text>
+  <rect x="991" y="313" width="129" height="47" rx="9" fill="#E2F3F0" stroke="none" stroke-width="2"/>
+  <text x="1055" y="345" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="21" font-weight="700" fill="#066D64" text-anchor="middle">確認済み</text>
+  <path d="M756 374 H1120" fill="none" stroke="#C9D8DE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+  <text x="755" y="428" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="24" font-weight="500" fill="#4C6173" text-anchor="start">小計</text>
+  <text x="1120" y="430" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="30" font-weight="700" fill="#152F49" text-anchor="end">10 m</text>
+  <rect x="753" y="471" width="370" height="133" rx="10" fill="#FFF0DE" stroke="none" stroke-width="2"/>
+  <text x="777" y="514" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="23" font-weight="700" fill="#A84A13" text-anchor="start">原図との照合が必要</text>
+  <text x="777" y="553" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="22" font-weight="400" fill="#1B3347" text-anchor="start">一覧の全件を確認しても、</text>
+  <text x="777" y="584" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="22" font-weight="400" fill="#1B3347" text-anchor="start">検出漏れは残り得る。</text>
+  <text x="48" y="713" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="#A84A13" text-anchor="start">①  原図上のBを選ぶ</text>
+  <path d="M322 702 H392" fill="none" stroke="#4C6173" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)" stroke-dasharray="none"/>
+  <text x="415" y="713" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="#205599" text-anchor="start">②  22mを入力して確認</text>
+  <path d="M736 702 H809" fill="none" stroke="#4C6173" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)" stroke-dasharray="none"/>
+  <text x="830" y="713" font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="25" font-weight="700" fill="#066D64" text-anchor="start">③  AとBを計32mで確定</text>
+</svg>
