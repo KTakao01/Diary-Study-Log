@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1140" viewBox="0 0 1200 1140" role="img" aria-labelledby="title desc">
-  <title id="title">ユースケース駆動開発を軸に各手法を組み合わせる流れ</title>
-  <desc id="desc">ヒアリングから課題を定義し、ストーリーマップを作る。ユースケース、OOUI、DDDを往復し、試作品で新たな要求が分かればユースケースを見直す。受け入れ条件を決めて実装し、検証結果に応じて実装または要求と仕様を見直す。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1280" viewBox="0 0 1320 1280" role="img" aria-labelledby="title desc">
+  <title id="title">戦略的DDDとストーリーマッピングを並行し、ユースケースを軸に設計する流れ</title>
+  <desc id="desc">業務観察から課題と価値を定める。ストーリーマッピングで業務の流れを、戦略的DDDで責任の境界を考える。ユースケース・OOUI・戦術的DDDを行き来し、試作品で要求を、業務ルールから境界を見直す。受け入れ条件を決め、実装後の検証結果に応じて実装や仕様を見直す。</desc>
   <defs>
     <marker id="forward" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto-start-reverse">
       <path d="M1 1 17 9 1 17Z" fill="#49657a"/>
@@ -12,61 +12,68 @@
       <path d="M1 1 17 9 1 17Z" fill="#285ba5"/>
     </marker>
   </defs>
-  <rect width="1200" height="1140" fill="#fff"/>
+  <rect width="1320" height="1280" fill="#fff"/>
   <g fill="#f2f6f9" stroke="#c5d5e0" stroke-width="2">
-    <rect x="312" y="24" width="576" height="72" rx="14"/>
-    <rect x="312" y="132" width="576" height="72" rx="14"/>
-    <rect x="312" y="240" width="576" height="72" rx="14"/>
+    <rect x="372" y="24" width="576" height="72" rx="14"/>
+    <rect x="372" y="140" width="576" height="72" rx="14"/>
+    <rect x="74" y="278" width="556" height="78" rx="14"/>
+    <rect x="768" y="278" width="400" height="78" rx="14"/>
   </g>
-  <rect x="370" y="348" width="460" height="78" rx="14" fill="#075f59"/>
+  <rect x="424" y="448" width="472" height="86" rx="14" fill="#075f59"/>
   <g fill="#e2f4f0" stroke="#7abeb4" stroke-width="2">
-    <rect x="212" y="512" width="256" height="74" rx="14"/>
-    <rect x="732" y="512" width="256" height="74" rx="14"/>
-    <rect x="108" y="642" width="464" height="74" rx="14"/>
+    <rect x="178" y="625" width="348" height="78" rx="14"/>
+    <rect x="794" y="625" width="348" height="78" rx="14"/>
+    <rect x="158" y="756" width="388" height="78" rx="14"/>
   </g>
   <g fill="#eaf2fe" stroke="#abc3e4" stroke-width="2">
-    <rect x="370" y="772" width="460" height="74" rx="14"/>
-    <rect x="370" y="902" width="460" height="74" rx="14"/>
-    <rect x="370" y="1032" width="460" height="74" rx="14"/>
+    <rect x="424" y="907" width="472" height="78" rx="14"/>
+    <rect x="424" y="1038" width="472" height="78" rx="14"/>
+    <rect x="424" y="1169" width="472" height="78" rx="14"/>
   </g>
   <g fill="none" stroke-width="4" stroke-linejoin="round">
     <g stroke="#49657a" marker-end="url(#forward)">
-      <path d="M600 97V128"/>
-      <path d="M600 205V236"/>
-      <path d="M600 313V344"/>
-      <path d="M831 403H1026Q1046 403 1046 423V789Q1046 809 1026 809H835"/>
-      <path d="M340 587V637"/>
-      <path d="M860 587V659Q860 679 840 679H780Q760 679 760 699V767"/>
-      <path d="M440 717V767"/>
-      <path d="M600 847V897"/>
-      <path d="M600 977V1027"/>
+      <path d="M660 97V136"/>
+      <path d="M526 213V225Q526 245 506 245H372Q352 245 352 265V274"/>
+      <path d="M794 213V225Q794 245 814 245H948Q968 245 968 265V274"/>
+      <path d="M352 357V382Q352 402 372 402H501Q521 402 521 422V444"/>
+      <path d="M968 357V382Q968 402 948 402H819Q799 402 799 422V444"/>
+      <path d="M352 704V752"/>
+      <path d="M660 535V903"/>
+      <path d="M968 704V926Q968 946 948 946H900"/>
+      <path d="M660 986V1034"/>
+      <path d="M660 1117V1165"/>
     </g>
+    <path d="M533 664H644A16 16 0 0 1 676 664H787" stroke="#fff" stroke-width="15"/>
     <g stroke="#08786f" marker-start="url(#both)" marker-end="url(#both)">
-      <path d="M448 429 340 508"/>
-      <path d="M752 429 860 508"/>
-      <path d="M473 549H727"/>
+      <path d="M635 317H763"/>
+      <path d="M497 537 352 622"/>
+      <path d="M823 537 968 622"/>
+      <path d="M531 664H644A16 16 0 0 1 676 664H789"/>
     </g>
     <g stroke="#285ba5" marker-end="url(#back)">
-      <path d="M107 679H67Q47 679 47 659V407Q47 387 67 387H366"/>
-      <path d="M831 1069H1133Q1153 1069 1153 1049V389Q1153 369 1133 369H834"/>
-      <path d="M369 1069H114Q94 1069 94 1049V959Q94 939 114 939H365"/>
+      <path d="M1143 664H1254Q1274 664 1274 644V337Q1274 317 1254 317H1172"/>
+      <path d="M157 795H136Q116 795 116 775V530Q116 510 136 510H420"/>
+      <path d="M423 1208H64Q44 1208 44 1188V491Q44 471 64 471H420"/>
+      <path d="M897 1208H1178Q1198 1208 1198 1188V1097Q1198 1077 1178 1077H900"/>
     </g>
   </g>
-  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-weight="700" text-anchor="middle" font-size="32" fill="#153449">
-    <text x="600" y="71">顧客へのヒアリング・業務観察</text>
-    <text x="600" y="179">課題・目的・提供価値の定義</text>
-    <text x="600" y="287">ユーザーストーリーマッピング</text>
-    <text x="600" y="399" fill="#fff" font-size="34">ユースケース駆動開発</text>
-    <text x="340" y="561" fill="#075f59" font-size="36">OOUI</text>
-    <text x="860" y="561" fill="#075f59" font-size="36">DDD</text>
-    <text x="340" y="690" font-size="31">プロトタイプで顧客検証</text>
-    <text x="600" y="820">BDD・受け入れ条件</text>
-    <text x="600" y="950">SDD・AIによる実装</text>
-    <text x="600" y="1080">自動テスト・Evals</text>
-    <g fill="#285ba5" font-size="28">
-      <text x="200" y="365">新たな要求の発見</text>
-      <text x="995" y="347">要求・仕様の問題</text>
-      <text x="218" y="917">実装上の問題</text>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-weight="700" text-anchor="middle" font-size="34" fill="#153449">
+    <text x="660" y="72">業務観察・ヒアリング</text>
+    <text x="660" y="188">課題・提供価値の定義</text>
+    <text x="352" y="329">ユーザーストーリーマッピング</text>
+    <text x="968" y="329">戦略的DDD</text>
+    <text x="660" y="503" fill="#fff" font-size="36">ユースケース駆動開発</text>
+    <text x="352" y="677" fill="#075f59" font-size="36">OOUI</text>
+    <text x="968" y="677" fill="#075f59" font-size="36">戦術的DDD</text>
+    <text x="352" y="807">プロトタイプ検証</text>
+    <text x="660" y="958">BDD・受け入れ条件</text>
+    <text x="660" y="1089">SDD・AIによる実装</text>
+    <text x="660" y="1220">自動テスト・Evals</text>
+    <g fill="#285ba5" font-size="30">
+      <text x="1113" y="500">境界の見直し</text>
+      <text x="254" y="553">新たな要求の発見</text>
+      <text x="204" y="452">仕様の見直し</text>
+      <text x="1047" y="1058">実装上の問題</text>
     </g>
   </g>
 </svg>
