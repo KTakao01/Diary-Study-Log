@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1140" viewBox="0 0 1200 1140" role="img" aria-labelledby="title desc">
+  <title id="title">ユースケース駆動開発を軸に各手法を組み合わせる流れ</title>
+  <desc id="desc">ヒアリングから課題を定義し、ストーリーマップを作る。ユースケース、OOUI、DDDを往復し、試作品で新たな要求が分かればユースケースを見直す。受け入れ条件を決めて実装し、検証結果に応じて実装または要求と仕様を見直す。</desc>
+  <defs>
+    <marker id="forward" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto-start-reverse">
+      <path d="M1 1 17 9 1 17Z" fill="#49657a"/>
+    </marker>
+    <marker id="both" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto-start-reverse">
+      <path d="M1 1 17 9 1 17Z" fill="#08786f"/>
+    </marker>
+    <marker id="back" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto-start-reverse">
+      <path d="M1 1 17 9 1 17Z" fill="#285ba5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="1140" fill="#fff"/>
+  <g fill="#f2f6f9" stroke="#c5d5e0" stroke-width="2">
+    <rect x="312" y="24" width="576" height="72" rx="14"/>
+    <rect x="312" y="132" width="576" height="72" rx="14"/>
+    <rect x="312" y="240" width="576" height="72" rx="14"/>
+  </g>
+  <rect x="370" y="348" width="460" height="78" rx="14" fill="#075f59"/>
+  <g fill="#e2f4f0" stroke="#7abeb4" stroke-width="2">
+    <rect x="212" y="512" width="256" height="74" rx="14"/>
+    <rect x="732" y="512" width="256" height="74" rx="14"/>
+    <rect x="108" y="642" width="464" height="74" rx="14"/>
+  </g>
+  <g fill="#eaf2fe" stroke="#abc3e4" stroke-width="2">
+    <rect x="370" y="772" width="460" height="74" rx="14"/>
+    <rect x="370" y="902" width="460" height="74" rx="14"/>
+    <rect x="370" y="1032" width="460" height="74" rx="14"/>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linejoin="round">
+    <g stroke="#49657a" marker-end="url(#forward)">
+      <path d="M600 97V128"/>
+      <path d="M600 205V236"/>
+      <path d="M600 313V344"/>
+      <path d="M831 403H1026Q1046 403 1046 423V789Q1046 809 1026 809H835"/>
+      <path d="M340 587V637"/>
+      <path d="M860 587V659Q860 679 840 679H780Q760 679 760 699V767"/>
+      <path d="M440 717V767"/>
+      <path d="M600 847V897"/>
+      <path d="M600 977V1027"/>
+    </g>
+    <g stroke="#08786f" marker-start="url(#both)" marker-end="url(#both)">
+      <path d="M448 429 340 508"/>
+      <path d="M752 429 860 508"/>
+      <path d="M473 549H727"/>
+    </g>
+    <g stroke="#285ba5" marker-end="url(#back)">
+      <path d="M107 679H67Q47 679 47 659V407Q47 387 67 387H366"/>
+      <path d="M831 1069H1133Q1153 1069 1153 1049V389Q1153 369 1133 369H834"/>
+      <path d="M369 1069H114Q94 1069 94 1049V959Q94 939 114 939H365"/>
+    </g>
+  </g>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-weight="700" text-anchor="middle" font-size="32" fill="#153449">
+    <text x="600" y="71">顧客へのヒアリング・業務観察</text>
+    <text x="600" y="179">課題・目的・提供価値の定義</text>
+    <text x="600" y="287">ユーザーストーリーマッピング</text>
+    <text x="600" y="399" fill="#fff" font-size="34">ユースケース駆動開発</text>
+    <text x="340" y="561" fill="#075f59" font-size="36">OOUI</text>
+    <text x="860" y="561" fill="#075f59" font-size="36">DDD</text>
+    <text x="340" y="690" font-size="31">プロトタイプで顧客検証</text>
+    <text x="600" y="820">BDD・受け入れ条件</text>
+    <text x="600" y="950">SDD・AIによる実装</text>
+    <text x="600" y="1080">自動テスト・Evals</text>
+    <g fill="#285ba5" font-size="28">
+      <text x="200" y="365">新たな要求の発見</text>
+      <text x="995" y="347">要求・仕様の問題</text>
+      <text x="218" y="917">実装上の問題</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
+  <title id="title">配管の確認状態の遷移</title>
+  <desc id="desc">AI抽出または手動追加で未確認になる。誤検出なら除外し、内容を確認すれば確認済みになる。確認済みから長さを変更すると未確認に戻り、数量を確定すると確定になる。</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0 0L13 7L0 14Z" fill="#375675"/>
+    </marker>
+    <marker id="back" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M0 0L13 7L0 14Z" fill="#086e66"/>
+    </marker>
+  </defs>
+  <rect width="900" height="320" fill="#fff"/>
+  <g fill="none" stroke="#375675" stroke-width="2.6" marker-end="url(#arrow)">
+    <path d="M32 100V71Q32 60 43 60H176"/>
+    <path d="M32 100V129Q32 140 43 140H176"/>
+    <path d="M332 60H473"/>
+    <path d="M474 140H333" stroke="#086e66" marker-end="url(#back)"/>
+    <path d="M646 100H765"/>
+    <path d="M255 160V232"/>
+  </g>
+  <circle cx="32" cy="100" r="11" fill="#132e47"/>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" text-anchor="middle" font-size="22" fill="#294d69">
+    <text x="102" y="45">AI抽出</text>
+    <text x="102" y="173">手動追加</text>
+    <text x="403" y="45">内容確認</text>
+    <text x="403" y="173" fill="#086e66">長さ変更</text>
+    <text x="706" y="84">数量確定</text>
+    <text x="307" y="204">誤検出</text>
+    <g font-size="26" font-weight="700">
+      <rect x="178" y="40" width="154" height="120" rx="15" fill="#e3effb" stroke="#759bbb" stroke-width="2"/>
+      <text x="255" y="110" fill="#132e47">未確認</text>
+      <rect x="475" y="40" width="171" height="120" rx="15" fill="#d8f2eb" stroke="#559a95" stroke-width="2"/>
+      <text x="560" y="110" fill="#08675f">確認済み</text>
+      <rect x="767" y="60" width="116" height="80" rx="15" fill="#08675f"/>
+      <text x="825" y="110" fill="#fff">確定</text>
+      <rect x="178" y="234" width="154" height="70" rx="15" fill="#f2f5f7" stroke="#8ea1b2" stroke-width="2"/>
+      <text x="255" y="279" fill="#425668">除外</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">案件・図面・配管・解析結果の関係</title>
+  <desc id="desc">一つの案件に複数の図面を登録できる。一つの図面には複数の配管と解析結果を関連付けられる。各欄は上から対象名、属性、操作。</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto">
+      <path d="M1 1L12 7L1 13" stroke="#395773" fill="none" stroke-width="2.5" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="900" height="550" fill="#fff"/>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" fill="#132e47" font-size="23">
+    <g stroke="#395773" stroke-width="2.5" stroke-linejoin="round" fill="none" marker-end="url(#arrow)">
+      <path d="M206 274H285"/>
+      <path d="M532 211H575V152H621"/>
+      <path d="M532 333H575V419H621"/>
+    </g>
+    <g text-anchor="middle" fill="#395773" font-weight="700">
+      <text x="223" y="261">1</text>
+      <text x="269" y="265" font-size="30">*</text>
+      <text x="550" y="198">1</text>
+      <text x="605" y="144" font-size="30">*</text>
+      <text x="550" y="320">1</text>
+      <text x="605" y="410" font-size="30">*</text>
+    </g>
+    <g transform="translate(18 195)">
+      <rect width="188" height="158" rx="11" fill="#fff" stroke="#86a6be" stroke-width="2"/>
+      <path d="M0 55V11Q0 0 11 0H177Q188 0 188 11V55Z" fill="#def0fb"/>
+      <path d="M0 55H188" stroke="#86a6be" stroke-width="2"/>
+      <text x="94" y="37" font-size="26" font-weight="700" text-anchor="middle">案件</text>
+      <text x="22" y="95">案件名</text>
+      <text x="22" y="132">担当者</text>
+    </g>
+    <g transform="translate(288 140)">
+      <rect width="244" height="268" rx="11" fill="#fff" stroke="#559a95" stroke-width="2"/>
+      <path d="M0 55V11Q0 0 11 0H233Q244 0 244 11V55Z" fill="#d3f1eb"/>
+      <path d="M0 55H244M0 159H244" stroke="#559a95" stroke-width="2"/>
+      <text x="122" y="37" font-size="26" font-weight="700" text-anchor="middle" fill="#05675e">図面</text>
+      <text x="20" y="95">図面名</text>
+      <text x="20" y="132">縮尺</text>
+      <text x="20" y="201" fill="#05675e">解析する()</text>
+      <text x="20" y="239" fill="#05675e">配管を追加する()</text>
+    </g>
+    <g transform="translate(624 16)">
+      <rect width="258" height="292" rx="11" fill="#fff" stroke="#86a6be" stroke-width="2"/>
+      <path d="M0 52V11Q0 0 11 0H247Q258 0 258 11V52Z" fill="#def0fb"/>
+      <path d="M0 52H258M0 171H258" stroke="#86a6be" stroke-width="2"/>
+      <text x="129" y="36" font-size="26" font-weight="700" text-anchor="middle">配管</text>
+      <text x="20" y="85">長さ</text>
+      <text x="20" y="119">口径</text>
+      <text x="20" y="153">確認状態</text>
+      <text x="20" y="204" fill="#05675e">修正する()</text>
+      <text x="20" y="238" fill="#05675e">削除する()</text>
+      <text x="20" y="272" fill="#05675e">確認する()</text>
+    </g>
+    <g transform="translate(624 332)">
+      <rect width="258" height="202" rx="11" fill="#fff" stroke="#86a6be" stroke-width="2"/>
+      <path d="M0 52V11Q0 0 11 0H247Q258 0 258 11V52Z" fill="#def0fb"/>
+      <path d="M0 52H258M0 142H258" stroke="#86a6be" stroke-width="2"/>
+      <text x="129" y="36" font-size="26" font-weight="700" text-anchor="middle">解析結果</text>
+      <text x="20" y="88">解析日時</text>
+      <text x="20" y="124">モデルバージョン</text>
+      <text x="20" y="181" fill="#05675e">比較する()</text>
+    </g>
+  </g>
+</svg>
