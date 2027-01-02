@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+  <title id="title">図面と配管のOOUIモデル図</title>
+  <desc id="desc">一つの図面に複数の配管がある。図面から配管Aを選ぶと、最新のAI推定11 m、確定長さ12 m、確定者が一か所に並び、推定値と確定値の比較や履歴の確認ができる。</desc>
+  <rect width="960" height="460" fill="#fff"/>
+  <g fill="none" stroke="#49657a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M336 230H497M484 218L497 230L484 242"/>
+  </g>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" font-size="28" fill="#153449">
+    <g fill="#49657a" text-anchor="middle" font-weight="700" font-size="26">
+      <text x="361" y="213">1</text>
+      <text x="469" y="213">0..*</text>
+      <text x="417" y="274">配管を選ぶ</text>
+    </g>
+    <g transform="translate(20 47)">
+      <rect width="316" height="366" rx="14" fill="#fff" stroke="#86a6be" stroke-width="2.5"/>
+      <path d="M0 72V14Q0 0 14 0H302Q316 0 316 14V72Z" fill="#eaf2fe"/>
+      <path d="M0 72H316M0 227H316" fill="none" stroke="#86a6be" stroke-width="2"/>
+      <text x="158" y="47" text-anchor="middle" font-size="32" font-weight="700" fill="#285ba5">図面</text>
+      <text x="28" y="134">図面名</text>
+      <text x="28" y="190">縮尺</text>
+      <g fill="#285ba5" font-weight="700">
+        <text x="28" y="282">再解析する</text>
+        <text x="28" y="335">配管を追加する</text>
+      </g>
+    </g>
+    <g transform="translate(500 20)">
+      <rect width="440" height="420" rx="14" fill="#fff" stroke="#559a95" stroke-width="2.5"/>
+      <path d="M0 72V14Q0 0 14 0H426Q440 0 440 14V72Z" fill="#e2f4f0"/>
+      <path d="M0 72H440M0 281H440" fill="none" stroke="#559a95" stroke-width="2"/>
+      <text x="220" y="47" text-anchor="middle" font-size="32" font-weight="700" fill="#075f59">配管（選択例 A）</text>
+      <text x="28" y="126">最新のAI推定</text>
+      <text x="28" y="187">確定長さ</text>
+      <text x="28" y="248">確定者</text>
+      <g text-anchor="end" font-weight="700">
+        <text x="412" y="126" font-size="32">11 m</text>
+        <text x="412" y="187" font-size="32">12 m</text>
+        <text x="412" y="248">担当者01</text>
+      </g>
+      <g fill="#075f59" font-weight="700">
+        <text x="28" y="336">推定値と確定値を比較する</text>
+        <text x="28" y="389">履歴を見る</text>
+      </g>
+    </g>
+  </g>
+</svg>

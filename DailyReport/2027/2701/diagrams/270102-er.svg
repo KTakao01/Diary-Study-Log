@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="616" viewBox="0 0 960 616" role="img" aria-labelledby="title desc">
+  <title id="title">配管と推定履歴、確定明細のER図</title>
+  <desc id="desc">一つの配管に対し、推定履歴は0件以上、確定明細は0件または1件。推定履歴は配管IDと実行番号の複合主キー、確定明細は配管IDだけを主キーにする。それぞれの配管IDは配管テーブルへの外部キーでもある。</desc>
+  <rect width="960" height="616" fill="#fff"/>
+  <g fill="none" stroke="#49657a" stroke-width="3" stroke-linejoin="round">
+    <path d="M338 210V262H243V314M622 210V262H717V314"/>
+    <path d="M326 220H350M326 228H350M610 220H634M610 228H634"/>
+    <path d="M230 314 243 294 256 314M705 302H729"/>
+    <circle cx="243" cy="284" r="8" fill="#fff"/>
+    <circle cx="717" cy="284" r="8" fill="#fff"/>
+  </g>
+  <g stroke-width="2">
+    <rect x="242" y="14" width="476" height="196" rx="12" fill="#f2f6f9" stroke="#9fb5c7"/>
+    <rect x="16" y="314" width="454" height="196" rx="12" fill="#eaf2fe" stroke="#abc3e4"/>
+    <rect x="490" y="314" width="454" height="196" rx="12" fill="#e2f4f0" stroke="#7abeb4"/>
+    <path d="M242 71H718M380 71V210" stroke="#9fb5c7"/>
+    <path d="M16 371H470M154 371V510" stroke="#abc3e4"/>
+    <path d="M490 371H944M628 371V510" stroke="#7abeb4"/>
+  </g>
+  <g font-family="Noto Sans CJK JP, Hiragino Sans, sans-serif" fill="#153449" font-size="26">
+    <g text-anchor="middle" font-weight="700" font-size="28">
+      <text x="480" y="53">PIPE　配管</text>
+      <text x="243" y="353" fill="#285ba5">ESTIMATE　推定履歴</text>
+      <text x="717" y="353" fill="#075f59">CONFIRMATION　確定明細</text>
+    </g>
+    <g text-anchor="middle" font-size="24" font-weight="700">
+      <text x="311" y="107">PK</text>
+      <text x="85" y="407" fill="#285ba5">PK, FK</text>
+      <text x="85" y="450" fill="#285ba5">PK</text>
+      <text x="559" y="407" fill="#075f59">PK, FK</text>
+      <text x="366" y="244">1</text>
+      <text x="594" y="244">1</text>
+      <text x="195" y="300">0..*</text>
+      <text x="766" y="300">0..1</text>
+    </g>
+    <text x="402" y="107">pipe_id</text>
+    <text x="402" y="150">drawing_revision_id</text>
+    <text x="402" y="193">label</text>
+    <text x="176" y="407">pipe_id</text>
+    <text x="176" y="450">run_no</text>
+    <text x="176" y="493">length_mm</text>
+    <text x="650" y="407">pipe_id</text>
+    <text x="650" y="450">length_mm</text>
+    <text x="650" y="493">confirmed_by</text>
+    <g text-anchor="middle">
+      <text x="243" y="553" fill="#285ba5" font-weight="700">配管ごとに実行番号で区別</text>
+      <text x="717" y="553" fill="#075f59" font-weight="700">配管ごとに最大1件</text>
+      <text x="480" y="598" font-size="23" fill="#49657a">PK は主キー、FK は外部キー。長さの単位は mm。</text>
+    </g>
+  </g>
+</svg>
